@@ -1,6 +1,6 @@
 /* MIMI site mock v2 — the YouTube banner's look: sunny garden, sticker logo, candy colours */
-@font-face{font-family:"MaliB";src:url(fonts/Mali-Bold.ttf);font-weight:700}
-@font-face{font-family:"Itim";src:url(fonts/Itim-Regular.ttf)}
+@font-face{font-family:"MaliB";src:url(fonts/Mali-Bold.woff2) format("woff2");font-display:swap;font-weight:700}
+@font-face{font-family:"Itim";src:url(fonts/Itim-Regular.woff2) format("woff2");font-display:swap}
 :root{
   --coral:#F0505A;--coral-l:#FF8C78;--yellow:#FFA514;--yellow-l:#FFDC50;--mint:#28AF96;--mint-l:#78DCBE;
   --sky:#3C8CEB;--sky-l:#82C8FF;--pink:#EB5AA0;--pink-l:#FFA0D2;--grape:#8264E6;
@@ -119,6 +119,7 @@ aside .card{display:block;margin-bottom:14px}.why+.why{margin-top:24px}
 .short-text h2{font-family:"MaliB",sans-serif;font-weight:700;font-size:22px;line-height:1.4;margin:0 0 6px}
 .short-text p{font-size:18px;line-height:1.5;margin:0 0 6px}
 .short-text a{font-size:16px;color:var(--sky)}
+.consent{position:fixed;z-index:10;left:16px;right:16px;bottom:16px;max-width:760px;margin:auto;padding:10px 14px;background:#fff;border:1px solid var(--coral);border-radius:16px;box-shadow:0 4px 18px rgba(92,48,30,.16);font-size:15px}.consent button{border:0;border-radius:999px;padding:6px 12px;margin-left:6px;font:inherit;cursor:pointer;background:var(--coral);color:#fff}.consent button[data-consent="denied"]{background:var(--sub)}
 .color-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .color-card{min-width:0}.paper{position:relative;aspect-ratio:1/1.414;background:#fff;border:1px solid #d7d1c9;border-radius:16px;padding:12px;box-shadow:0 10px 20px rgba(92,48,30,.16);transform:rotate(-1.2deg);transition:transform .18s,box-shadow .18s}
 .color-card:nth-child(even) .paper{transform:rotate(1.2deg)}.color-card:nth-child(3n) .paper{transform:rotate(-.7deg)}
