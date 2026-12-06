@@ -1,6 +1,23 @@
 // Bump cache version whenever bundled code/assets change.
-const CACHE = 'mimi-offline-v6';
+const CACHE = 'mimi-offline-v8';
 const FILES = [
+  "assets/assets/images/logo_th_c_text.png",
+  "assets/assets/images/part_mimi_home.png",
+  "assets/assets/images/part_mimi_listen.png",
+  "assets/assets/images/part_mimi_talk.png",
+  "assets/assets/images/part_mimi_think.png",
+  "assets/assets/images/part_mimi_cheer.png",
+  "assets/assets/images/part_mimi_reward.png",
+  "assets/assets/images/part_daddy.png",
+  "assets/assets/images/part_papa.png",
+  "assets/assets/images/part_chest.png",
+  "assets/assets/images/part_controller.png",
+  "assets/assets/images/part_chicken.png",
+  "assets/assets/images/part_sparkle_large.png",
+  "assets/assets/images/part_sparkle_small.png",
+  "assets/assets/images/part_rays.png",
+  "assets/assets/images/part_star.png",
+
   "assets/assets/data/japanese_words.json",
   "assets/assets/images/papa_cutout.png",
   "assets/assets/images/papa_wave_cutout.png",
