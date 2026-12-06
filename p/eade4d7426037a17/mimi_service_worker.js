@@ -1,0 +1,81 @@
+// Bump cache version whenever bundled code/assets change.
+const CACHE = 'mimi-offline-v2';
+const FILES = [
+  "./",
+  "index.html",
+  "main.dart.js",
+  "flutter_bootstrap.js",
+  "flutter.js",
+  "manifest.json",
+  "favicon.png",
+  "assets/AssetManifest.bin",
+  "assets/AssetManifest.bin.json",
+  "assets/FontManifest.json",
+  "assets/shaders/ink_sparkle.frag",
+  "assets/shaders/stretch_effect.frag",
+  "assets/packages/material_ui/shaders/ink_sparkle.frag",
+  "assets/fonts/MaterialIcons-Regular.otf",
+  "canvaskit/canvaskit.js",
+  "canvaskit/canvaskit.wasm",
+  "canvaskit/chromium/canvaskit.js",
+  "canvaskit/chromium/canvaskit.wasm",
+  "assets/assets/images/mimi_indoor_v1.png",
+  "assets/assets/images/uncle_sloth_v1.png",
+  "assets/assets/images/logo_th_a_h.png",
+  "assets/assets/images/bg_house_inside_v1.png",
+  "assets/assets/images/bg_house_garden_v2.png",
+  "assets/assets/pictures/happy.png",
+  "assets/assets/pictures/mouth.png",
+  "assets/assets/pictures/three.png",
+  "assets/assets/pictures/thank_you.png",
+  "assets/assets/pictures/sad.png",
+  "assets/assets/pictures/yellow.png",
+  "assets/assets/pictures/motorbike.png",
+  "assets/assets/pictures/bird.png",
+  "assets/assets/pictures/mango.png",
+  "assets/assets/pictures/two.png",
+  "assets/assets/pictures/four.png",
+  "assets/assets/pictures/hand.png",
+  "assets/assets/pictures/sleepy.png",
+  "assets/assets/pictures/hands.png",
+  "assets/assets/pictures/bye-bye.png",
+  "assets/assets/pictures/sloth.png",
+  "assets/assets/pictures/green.png",
+  "assets/assets/pictures/rice.png",
+  "assets/assets/pictures/five.png",
+  "assets/assets/pictures/water.png",
+  "assets/assets/pictures/hello.png",
+  "assets/assets/pictures/one.png",
+  "assets/assets/pictures/outfit.png",
+  "assets/assets/pictures/car.png",
+  "assets/assets/pictures/decoration.png",
+  "assets/assets/pictures/hot.png",
+  "assets/assets/pictures/sun.png",
+  "assets/assets/pictures/eyes.png",
+  "assets/assets/pictures/tuk-tuk.png",
+  "assets/assets/pictures/sticker.png",
+  "assets/assets/pictures/red.png",
+  "assets/assets/pictures/rain.png",
+  "assets/assets/pictures/crocodile.png",
+  "assets/assets/fonts/Mitr-SemiBold.ttf",
+  "assets/assets/data/thai_letters.json",
+  "icons/Icon-192.png",
+  "icons/Icon-512.png",
+  "icons/Icon-maskable-192.png",
+  "icons/Icon-maskable-512.png"
+];
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('mimi-offline-') && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', event => {
+  const url = new URL(event.request.url);
+  if (event.request.method !== 'GET' || url.origin !== self.location.origin) return;
+  event.respondWith(caches.open(CACHE).then(async cache => {
+    const cached = await cache.match(event.request, {ignoreSearch: true});
+    if (cached) return cached;
+    return fetch(event.request);
+  }));
+});
