@@ -108,7 +108,7 @@ footer img{height:56px;width:auto}
 
 /* Production elements retain the v2 layout. */
 img{height:auto}.hero h1{margin:0}.card>img{width:100%}
-.nb{display:inline-block;text-wrap:balance}.sec-head{flex-wrap:wrap;row-gap:0}.sec-head .more{white-space:nowrap}#thammai .sec-head{padding-right:120px}
+.nb{display:inline-block;text-wrap:balance}.short-text p{text-wrap:pretty}.sec-head{flex-wrap:wrap;row-gap:0}.sec-head .more{white-space:nowrap}#thammai .sec-head{padding-right:120px}
 .video{display:block}.play{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#F0505A;color:white;border:3px solid white;border-radius:50%;width:70px;height:70px;display:grid;place-items:center;font-size:30px}
 .video::after{display:none}.video-frame{width:100%;aspect-ratio:16/9;border:0;border-radius:20px}
 aside .card{display:block;margin-bottom:14px}.why+.why{margin-top:24px}
