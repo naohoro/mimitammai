@@ -1,6 +1,7 @@
 // Bump cache version whenever bundled code/assets change.
-const CACHE = 'mimi-offline-v2';
+const CACHE = 'mimi-offline-v3';
 const FILES = [
+  "assets/assets/data/jaek_luuk.json",
   "./",
   "index.html",
   "main.dart.js",

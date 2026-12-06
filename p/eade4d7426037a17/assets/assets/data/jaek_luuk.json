@@ -1,0 +1,973 @@
+{
+  "_review": "要Pui",
+  "letters": {
+    "th_letter_01": [
+      {
+        "left": "ก",
+        "right": "า",
+        "text": "กา"
+      },
+      {
+        "left": "ก",
+        "right": "ี",
+        "text": "กี"
+      },
+      {
+        "left": "ก",
+        "right": "ู",
+        "text": "กู"
+      },
+      {
+        "left": "โ",
+        "right": "ก",
+        "text": "โก"
+      }
+    ],
+    "th_letter_02": [
+      {
+        "left": "ข",
+        "right": "า",
+        "text": "ขา"
+      },
+      {
+        "left": "ข",
+        "right": "ี",
+        "text": "ขี"
+      },
+      {
+        "left": "ข",
+        "right": "ู",
+        "text": "ขู"
+      },
+      {
+        "left": "โ",
+        "right": "ข",
+        "text": "โข"
+      }
+    ],
+    "th_letter_03": [
+      {
+        "left": "ฃ",
+        "right": "า",
+        "text": "ฃา"
+      },
+      {
+        "left": "ฃ",
+        "right": "ี",
+        "text": "ฃี"
+      },
+      {
+        "left": "ฃ",
+        "right": "ู",
+        "text": "ฃู"
+      },
+      {
+        "left": "โ",
+        "right": "ฃ",
+        "text": "โฃ"
+      }
+    ],
+    "th_letter_04": [
+      {
+        "left": "ค",
+        "right": "า",
+        "text": "คา"
+      },
+      {
+        "left": "ค",
+        "right": "ี",
+        "text": "คี"
+      },
+      {
+        "left": "ค",
+        "right": "ู",
+        "text": "คู"
+      },
+      {
+        "left": "โ",
+        "right": "ค",
+        "text": "โค"
+      }
+    ],
+    "th_letter_05": [
+      {
+        "left": "ฅ",
+        "right": "า",
+        "text": "ฅา"
+      },
+      {
+        "left": "ฅ",
+        "right": "ี",
+        "text": "ฅี"
+      },
+      {
+        "left": "ฅ",
+        "right": "ู",
+        "text": "ฅู"
+      },
+      {
+        "left": "โ",
+        "right": "ฅ",
+        "text": "โฅ"
+      }
+    ],
+    "th_letter_06": [
+      {
+        "left": "ฆ",
+        "right": "า",
+        "text": "ฆา"
+      },
+      {
+        "left": "ฆ",
+        "right": "ี",
+        "text": "ฆี"
+      },
+      {
+        "left": "ฆ",
+        "right": "ู",
+        "text": "ฆู"
+      },
+      {
+        "left": "โ",
+        "right": "ฆ",
+        "text": "โฆ"
+      }
+    ],
+    "th_letter_07": [
+      {
+        "left": "ง",
+        "right": "า",
+        "text": "งา"
+      },
+      {
+        "left": "ง",
+        "right": "ี",
+        "text": "งี"
+      },
+      {
+        "left": "ง",
+        "right": "ู",
+        "text": "งู"
+      },
+      {
+        "left": "โ",
+        "right": "ง",
+        "text": "โง"
+      }
+    ],
+    "th_letter_08": [
+      {
+        "left": "จ",
+        "right": "า",
+        "text": "จา"
+      },
+      {
+        "left": "จ",
+        "right": "ี",
+        "text": "จี"
+      },
+      {
+        "left": "จ",
+        "right": "ู",
+        "text": "จู"
+      },
+      {
+        "left": "โ",
+        "right": "จ",
+        "text": "โจ"
+      }
+    ],
+    "th_letter_09": [
+      {
+        "left": "ฉ",
+        "right": "า",
+        "text": "ฉา"
+      },
+      {
+        "left": "ฉ",
+        "right": "ี",
+        "text": "ฉี"
+      },
+      {
+        "left": "ฉ",
+        "right": "ู",
+        "text": "ฉู"
+      },
+      {
+        "left": "โ",
+        "right": "ฉ",
+        "text": "โฉ"
+      }
+    ],
+    "th_letter_10": [
+      {
+        "left": "ช",
+        "right": "า",
+        "text": "ชา"
+      },
+      {
+        "left": "ช",
+        "right": "ี",
+        "text": "ชี"
+      },
+      {
+        "left": "ช",
+        "right": "ู",
+        "text": "ชู"
+      },
+      {
+        "left": "โ",
+        "right": "ช",
+        "text": "โช"
+      }
+    ],
+    "th_letter_11": [
+      {
+        "left": "ซ",
+        "right": "า",
+        "text": "ซา"
+      },
+      {
+        "left": "ซ",
+        "right": "ี",
+        "text": "ซี"
+      },
+      {
+        "left": "ซ",
+        "right": "ู",
+        "text": "ซู"
+      },
+      {
+        "left": "โ",
+        "right": "ซ",
+        "text": "โซ"
+      }
+    ],
+    "th_letter_12": [
+      {
+        "left": "ฌ",
+        "right": "า",
+        "text": "ฌา"
+      },
+      {
+        "left": "ฌ",
+        "right": "ี",
+        "text": "ฌี"
+      },
+      {
+        "left": "ฌ",
+        "right": "ู",
+        "text": "ฌู"
+      },
+      {
+        "left": "โ",
+        "right": "ฌ",
+        "text": "โฌ"
+      }
+    ],
+    "th_letter_13": [
+      {
+        "left": "ญ",
+        "right": "า",
+        "text": "ญา"
+      },
+      {
+        "left": "ญ",
+        "right": "ี",
+        "text": "ญี"
+      },
+      {
+        "left": "ญ",
+        "right": "ู",
+        "text": "ญู"
+      },
+      {
+        "left": "โ",
+        "right": "ญ",
+        "text": "โญ"
+      }
+    ],
+    "th_letter_14": [
+      {
+        "left": "ฎ",
+        "right": "า",
+        "text": "ฎา"
+      },
+      {
+        "left": "ฎ",
+        "right": "ี",
+        "text": "ฎี"
+      },
+      {
+        "left": "ฎ",
+        "right": "ู",
+        "text": "ฎู"
+      },
+      {
+        "left": "โ",
+        "right": "ฎ",
+        "text": "โฎ"
+      }
+    ],
+    "th_letter_15": [
+      {
+        "left": "ฏ",
+        "right": "า",
+        "text": "ฏา"
+      },
+      {
+        "left": "ฏ",
+        "right": "ี",
+        "text": "ฏี"
+      },
+      {
+        "left": "ฏ",
+        "right": "ู",
+        "text": "ฏู"
+      },
+      {
+        "left": "โ",
+        "right": "ฏ",
+        "text": "โฏ"
+      }
+    ],
+    "th_letter_16": [
+      {
+        "left": "ฐ",
+        "right": "า",
+        "text": "ฐา"
+      },
+      {
+        "left": "ฐ",
+        "right": "ี",
+        "text": "ฐี"
+      },
+      {
+        "left": "ฐ",
+        "right": "ู",
+        "text": "ฐู"
+      },
+      {
+        "left": "โ",
+        "right": "ฐ",
+        "text": "โฐ"
+      }
+    ],
+    "th_letter_17": [
+      {
+        "left": "ฑ",
+        "right": "า",
+        "text": "ฑา"
+      },
+      {
+        "left": "ฑ",
+        "right": "ี",
+        "text": "ฑี"
+      },
+      {
+        "left": "ฑ",
+        "right": "ู",
+        "text": "ฑู"
+      },
+      {
+        "left": "โ",
+        "right": "ฑ",
+        "text": "โฑ"
+      }
+    ],
+    "th_letter_18": [
+      {
+        "left": "ฒ",
+        "right": "า",
+        "text": "ฒา"
+      },
+      {
+        "left": "ฒ",
+        "right": "ี",
+        "text": "ฒี"
+      },
+      {
+        "left": "ฒ",
+        "right": "ู",
+        "text": "ฒู"
+      },
+      {
+        "left": "โ",
+        "right": "ฒ",
+        "text": "โฒ"
+      }
+    ],
+    "th_letter_19": [
+      {
+        "left": "ณ",
+        "right": "า",
+        "text": "ณา"
+      },
+      {
+        "left": "ณ",
+        "right": "ี",
+        "text": "ณี"
+      },
+      {
+        "left": "ณ",
+        "right": "ู",
+        "text": "ณู"
+      },
+      {
+        "left": "โ",
+        "right": "ณ",
+        "text": "โณ"
+      }
+    ],
+    "th_letter_20": [
+      {
+        "left": "ด",
+        "right": "า",
+        "text": "ดา"
+      },
+      {
+        "left": "ด",
+        "right": "ี",
+        "text": "ดี"
+      },
+      {
+        "left": "ด",
+        "right": "ู",
+        "text": "ดู"
+      },
+      {
+        "left": "โ",
+        "right": "ด",
+        "text": "โด"
+      }
+    ],
+    "th_letter_21": [
+      {
+        "left": "ต",
+        "right": "า",
+        "text": "ตา"
+      },
+      {
+        "left": "ต",
+        "right": "ี",
+        "text": "ตี"
+      },
+      {
+        "left": "ต",
+        "right": "ู",
+        "text": "ตู"
+      },
+      {
+        "left": "โ",
+        "right": "ต",
+        "text": "โต"
+      }
+    ],
+    "th_letter_22": [
+      {
+        "left": "ถ",
+        "right": "า",
+        "text": "ถา"
+      },
+      {
+        "left": "ถ",
+        "right": "ี",
+        "text": "ถี"
+      },
+      {
+        "left": "ถ",
+        "right": "ู",
+        "text": "ถู"
+      },
+      {
+        "left": "โ",
+        "right": "ถ",
+        "text": "โถ"
+      }
+    ],
+    "th_letter_23": [
+      {
+        "left": "ท",
+        "right": "า",
+        "text": "ทา"
+      },
+      {
+        "left": "ท",
+        "right": "ี",
+        "text": "ที"
+      },
+      {
+        "left": "ท",
+        "right": "ู",
+        "text": "ทู"
+      },
+      {
+        "left": "โ",
+        "right": "ท",
+        "text": "โท"
+      }
+    ],
+    "th_letter_24": [
+      {
+        "left": "ธ",
+        "right": "า",
+        "text": "ธา"
+      },
+      {
+        "left": "ธ",
+        "right": "ี",
+        "text": "ธี"
+      },
+      {
+        "left": "ธ",
+        "right": "ู",
+        "text": "ธู"
+      },
+      {
+        "left": "โ",
+        "right": "ธ",
+        "text": "โธ"
+      }
+    ],
+    "th_letter_25": [
+      {
+        "left": "น",
+        "right": "า",
+        "text": "นา"
+      },
+      {
+        "left": "น",
+        "right": "ี",
+        "text": "นี"
+      },
+      {
+        "left": "น",
+        "right": "ู",
+        "text": "นู"
+      },
+      {
+        "left": "โ",
+        "right": "น",
+        "text": "โน"
+      }
+    ],
+    "th_letter_26": [
+      {
+        "left": "บ",
+        "right": "า",
+        "text": "บา"
+      },
+      {
+        "left": "บ",
+        "right": "ี",
+        "text": "บี"
+      },
+      {
+        "left": "บ",
+        "right": "ู",
+        "text": "บู"
+      },
+      {
+        "left": "โ",
+        "right": "บ",
+        "text": "โบ"
+      }
+    ],
+    "th_letter_27": [
+      {
+        "left": "ป",
+        "right": "า",
+        "text": "ปา"
+      },
+      {
+        "left": "ป",
+        "right": "ี",
+        "text": "ปี"
+      },
+      {
+        "left": "ป",
+        "right": "ู",
+        "text": "ปู"
+      },
+      {
+        "left": "โ",
+        "right": "ป",
+        "text": "โป"
+      }
+    ],
+    "th_letter_28": [
+      {
+        "left": "ผ",
+        "right": "า",
+        "text": "ผา"
+      },
+      {
+        "left": "ผ",
+        "right": "ี",
+        "text": "ผี"
+      },
+      {
+        "left": "ผ",
+        "right": "ู",
+        "text": "ผู"
+      },
+      {
+        "left": "โ",
+        "right": "ผ",
+        "text": "โผ"
+      }
+    ],
+    "th_letter_29": [
+      {
+        "left": "ฝ",
+        "right": "า",
+        "text": "ฝา"
+      },
+      {
+        "left": "ฝ",
+        "right": "ี",
+        "text": "ฝี"
+      },
+      {
+        "left": "ฝ",
+        "right": "ู",
+        "text": "ฝู"
+      },
+      {
+        "left": "โ",
+        "right": "ฝ",
+        "text": "โฝ"
+      }
+    ],
+    "th_letter_30": [
+      {
+        "left": "พ",
+        "right": "า",
+        "text": "พา"
+      },
+      {
+        "left": "พ",
+        "right": "ี",
+        "text": "พี"
+      },
+      {
+        "left": "พ",
+        "right": "ู",
+        "text": "พู"
+      },
+      {
+        "left": "โ",
+        "right": "พ",
+        "text": "โพ"
+      }
+    ],
+    "th_letter_31": [
+      {
+        "left": "ฟ",
+        "right": "า",
+        "text": "ฟา"
+      },
+      {
+        "left": "ฟ",
+        "right": "ี",
+        "text": "ฟี"
+      },
+      {
+        "left": "ฟ",
+        "right": "ู",
+        "text": "ฟู"
+      },
+      {
+        "left": "โ",
+        "right": "ฟ",
+        "text": "โฟ"
+      }
+    ],
+    "th_letter_32": [
+      {
+        "left": "ภ",
+        "right": "า",
+        "text": "ภา"
+      },
+      {
+        "left": "ภ",
+        "right": "ี",
+        "text": "ภี"
+      },
+      {
+        "left": "ภ",
+        "right": "ู",
+        "text": "ภู"
+      },
+      {
+        "left": "โ",
+        "right": "ภ",
+        "text": "โภ"
+      }
+    ],
+    "th_letter_33": [
+      {
+        "left": "ม",
+        "right": "า",
+        "text": "มา"
+      },
+      {
+        "left": "ม",
+        "right": "ี",
+        "text": "มี"
+      },
+      {
+        "left": "ม",
+        "right": "ู",
+        "text": "มู"
+      },
+      {
+        "left": "โ",
+        "right": "ม",
+        "text": "โม"
+      }
+    ],
+    "th_letter_34": [
+      {
+        "left": "ย",
+        "right": "า",
+        "text": "ยา"
+      },
+      {
+        "left": "ย",
+        "right": "ี",
+        "text": "ยี"
+      },
+      {
+        "left": "ย",
+        "right": "ู",
+        "text": "ยู"
+      },
+      {
+        "left": "โ",
+        "right": "ย",
+        "text": "โย"
+      }
+    ],
+    "th_letter_35": [
+      {
+        "left": "ร",
+        "right": "า",
+        "text": "รา"
+      },
+      {
+        "left": "ร",
+        "right": "ี",
+        "text": "รี"
+      },
+      {
+        "left": "ร",
+        "right": "ู",
+        "text": "รู"
+      },
+      {
+        "left": "โ",
+        "right": "ร",
+        "text": "โร"
+      }
+    ],
+    "th_letter_36": [
+      {
+        "left": "ล",
+        "right": "า",
+        "text": "ลา"
+      },
+      {
+        "left": "ล",
+        "right": "ี",
+        "text": "ลี"
+      },
+      {
+        "left": "ล",
+        "right": "ู",
+        "text": "ลู"
+      },
+      {
+        "left": "โ",
+        "right": "ล",
+        "text": "โล"
+      }
+    ],
+    "th_letter_37": [
+      {
+        "left": "ว",
+        "right": "า",
+        "text": "วา"
+      },
+      {
+        "left": "ว",
+        "right": "ี",
+        "text": "วี"
+      },
+      {
+        "left": "ว",
+        "right": "ู",
+        "text": "วู"
+      },
+      {
+        "left": "โ",
+        "right": "ว",
+        "text": "โว"
+      }
+    ],
+    "th_letter_38": [
+      {
+        "left": "ศ",
+        "right": "า",
+        "text": "ศา"
+      },
+      {
+        "left": "ศ",
+        "right": "ี",
+        "text": "ศี"
+      },
+      {
+        "left": "ศ",
+        "right": "ู",
+        "text": "ศู"
+      },
+      {
+        "left": "โ",
+        "right": "ศ",
+        "text": "โศ"
+      }
+    ],
+    "th_letter_39": [
+      {
+        "left": "ษ",
+        "right": "า",
+        "text": "ษา"
+      },
+      {
+        "left": "ษ",
+        "right": "ี",
+        "text": "ษี"
+      },
+      {
+        "left": "ษ",
+        "right": "ู",
+        "text": "ษู"
+      },
+      {
+        "left": "โ",
+        "right": "ษ",
+        "text": "โษ"
+      }
+    ],
+    "th_letter_40": [
+      {
+        "left": "ส",
+        "right": "า",
+        "text": "สา"
+      },
+      {
+        "left": "ส",
+        "right": "ี",
+        "text": "สี"
+      },
+      {
+        "left": "ส",
+        "right": "ู",
+        "text": "สู"
+      },
+      {
+        "left": "โ",
+        "right": "ส",
+        "text": "โส"
+      }
+    ],
+    "th_letter_41": [
+      {
+        "left": "ห",
+        "right": "า",
+        "text": "หา"
+      },
+      {
+        "left": "ห",
+        "right": "ี",
+        "text": "หี"
+      },
+      {
+        "left": "ห",
+        "right": "ู",
+        "text": "หู"
+      },
+      {
+        "left": "โ",
+        "right": "ห",
+        "text": "โห"
+      }
+    ],
+    "th_letter_42": [
+      {
+        "left": "ฬ",
+        "right": "า",
+        "text": "ฬา"
+      },
+      {
+        "left": "ฬ",
+        "right": "ี",
+        "text": "ฬี"
+      },
+      {
+        "left": "ฬ",
+        "right": "ู",
+        "text": "ฬู"
+      },
+      {
+        "left": "โ",
+        "right": "ฬ",
+        "text": "โฬ"
+      }
+    ],
+    "th_letter_43": [
+      {
+        "left": "อ",
+        "right": "า",
+        "text": "อา"
+      },
+      {
+        "left": "อ",
+        "right": "ี",
+        "text": "อี"
+      },
+      {
+        "left": "อ",
+        "right": "ู",
+        "text": "อู"
+      },
+      {
+        "left": "โ",
+        "right": "อ",
+        "text": "โอ"
+      }
+    ],
+    "th_letter_44": [
+      {
+        "left": "ฮ",
+        "right": "า",
+        "text": "ฮา"
+      },
+      {
+        "left": "ฮ",
+        "right": "ี",
+        "text": "ฮี"
+      },
+      {
+        "left": "ฮ",
+        "right": "ู",
+        "text": "ฮู"
+      },
+      {
+        "left": "โ",
+        "right": "ฮ",
+        "text": "โฮ"
+      }
+    ]
+  }
+}
