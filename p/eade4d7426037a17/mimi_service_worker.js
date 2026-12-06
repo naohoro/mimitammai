@@ -1,5 +1,5 @@
 // Bump cache version whenever bundled code/assets change.
-const CACHE = 'mimi-offline-v12';
+const CACHE = 'mimi-offline-v15';
 const FILES = [
   "assets/assets/images/logo_th_c_text.png",
   "assets/assets/images/part_mimi_home.png",
@@ -90,6 +90,7 @@ const FILES = [
   "assets/assets/pictures/rain.png",
   "assets/assets/pictures/crocodile.png",
   "assets/assets/fonts/Mitr-SemiBold.ttf",
+  "assets/assets/fonts/MimiLesson.ttf",
   "assets/assets/data/thai_letters.json",
   "assets/assets/audio/voice/manifest.json",
   "icons/Icon-192.png",

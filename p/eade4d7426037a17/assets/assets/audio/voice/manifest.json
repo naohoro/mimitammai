@@ -224,6 +224,11 @@
   "โฮ": "audio/voice/syl/th_letter_44_4.mp3"
  },
  "th": {
+  "memory_intro": "audio/voice/th/memory_intro.mp3",
+  "memory_turn": "audio/voice/th/memory_turn.mp3",
+  "buffalo_mango": "audio/voice/th/buffalo_mango.mp3",
+  "buffalo_rice": "audio/voice/th/buffalo_rice.mp3",
+  "buffalo_water": "audio/voice/th/buffalo_water.mp3",
   "home_hello": "audio/voice/th/home_hello.mp3",
   "room_thai": "audio/voice/th/room_thai.mp3",
   "room_english": "audio/voice/th/room_english.mp3",
