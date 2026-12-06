@@ -1,6 +1,20 @@
 // Bump cache version whenever bundled code/assets change.
-const CACHE = 'mimi-offline-v3';
+const CACHE = 'mimi-offline-v5';
 const FILES = [
+  "assets/assets/data/japanese_words.json",
+  "assets/assets/images/papa_cutout.png",
+  "assets/assets/images/papa_wave_cutout.png",
+  "assets/assets/pictures/see_you.png",
+  "assets/assets/pictures/itadakimasu.png",
+  "assets/assets/pictures/yummy.png",
+  "assets/assets/pictures/great.png",
+  "assets/assets/pictures/sorry.png",
+  "assets/assets/pictures/okay.png",
+  "assets/assets/pictures/cute.png",
+  "assets/assets/pictures/yes.png",
+  "assets/assets/pictures/no.png",
+  "assets/assets/pictures/itte_kimasu.png",
+
   "assets/assets/data/jaek_luuk.json",
   "./",
   "index.html",
@@ -60,6 +74,7 @@ const FILES = [
   "assets/assets/pictures/crocodile.png",
   "assets/assets/fonts/Mitr-SemiBold.ttf",
   "assets/assets/data/thai_letters.json",
+  "assets/assets/audio/voice/manifest.json",
   "icons/Icon-192.png",
   "icons/Icon-512.png",
   "icons/Icon-maskable-192.png",
@@ -77,6 +92,14 @@ self.addEventListener('fetch', event => {
   event.respondWith(caches.open(CACHE).then(async cache => {
     const cached = await cache.match(event.request, {ignoreSearch: true});
     if (cached) return cached;
-    return fetch(event.request);
+    const response = await fetch(event.request);
+    if (response.status === 200 && url.pathname.includes("/assets/assets/audio/voice/")) {
+      try {
+        await cache.put(event.request, response.clone());
+      } catch (_) {
+        // Playback still works when browser storage is full or unavailable.
+      }
+    }
+    return response;
   }));
 });

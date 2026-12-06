@@ -1,0 +1,120 @@
+{
+ "_review": "タイ語の意味・読み方はすべて【要Pui】。日本語＝パパ（Nao Horota 声クローン）",
+ "episodes": [
+  [
+   {
+    "ja": "こんにちは",
+    "slug": "konnichiwa",
+    "th": "สวัสดี",
+    "th_reading": "คนนิจิวะ",
+    "picture": "hello"
+   },
+   {
+    "ja": "ありがとう",
+    "slug": "arigatou",
+    "th": "ขอบคุณ",
+    "th_reading": "อาริงาโตะ",
+    "picture": "thank_you"
+   },
+   {
+    "ja": "バイバイ",
+    "slug": "baibai",
+    "th": "บ๊ายบาย",
+    "th_reading": "บ๊ายบาย",
+    "picture": "bye-bye"
+   }
+  ],
+  [
+   {
+    "ja": "おはよう",
+    "slug": "ohayou",
+    "th": "อรุณสวัสดิ์",
+    "th_reading": "โอฮาโย",
+    "picture": "sun"
+   },
+   {
+    "ja": "おやすみ",
+    "slug": "oyasumi",
+    "th": "ฝันดีนะ",
+    "th_reading": "โอยาสุมิ",
+    "picture": "sleepy"
+   },
+   {
+    "ja": "またね",
+    "slug": "matane",
+    "th": "แล้วเจอกันนะ",
+    "th_reading": "มาตะเนะ",
+    "picture": "see_you"
+   }
+  ],
+  [
+   {
+    "ja": "いただきます",
+    "slug": "itadakimasu",
+    "th": "ขอบคุณสำหรับอาหาร",
+    "th_reading": "อิตาดากิมัส",
+    "picture": "itadakimasu"
+   },
+   {
+    "ja": "おいしい",
+    "slug": "oishii",
+    "th": "อร่อย",
+    "th_reading": "โออิชี่",
+    "picture": "yummy"
+   },
+   {
+    "ja": "すごい",
+    "slug": "sugoi",
+    "th": "สุดยอด",
+    "th_reading": "สุโก้ย",
+    "picture": "great"
+   }
+  ],
+  [
+   {
+    "ja": "ごめんね",
+    "slug": "gomenne",
+    "th": "ขอโทษนะ",
+    "th_reading": "โกเมนเนะ",
+    "picture": "sorry"
+   },
+   {
+    "ja": "だいじょうぶ",
+    "slug": "daijoubu",
+    "th": "ไม่เป็นไร",
+    "th_reading": "ไดโจบุ",
+    "picture": "okay"
+   },
+   {
+    "ja": "かわいい",
+    "slug": "kawaii",
+    "th": "น่ารัก",
+    "th_reading": "คาวาอี้",
+    "picture": "cute"
+   }
+  ],
+  [
+   {
+    "ja": "はい",
+    "slug": "hai",
+    "th": "ใช่",
+    "th_reading": "ไฮ",
+    "picture": "yes"
+   },
+   {
+    "ja": "いいえ",
+    "slug": "iie",
+    "th": "ไม่ใช่",
+    "th_reading": "อีเอะ",
+    "picture": "no"
+   },
+   {
+    "ja": "いってきます",
+    "slug": "ittekimasu",
+    "th": "ไปก่อนนะ",
+    "th_reading": "อิตเตะคิมัส",
+    "picture": "itte_kimasu"
+   }
+  ]
+ ]
+}
