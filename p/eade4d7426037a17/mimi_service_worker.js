@@ -1,5 +1,5 @@
 // Bump cache version whenever bundled code/assets change.
-const CACHE = 'mimi-offline-v9';
+const CACHE = 'mimi-offline-v10';
 const FILES = [
   "assets/assets/images/logo_th_c_text.png",
   "assets/assets/images/part_mimi_home.png",
@@ -97,8 +97,9 @@ const FILES = [
   "icons/Icon-maskable-192.png",
   "icons/Icon-maskable-512.png"
 ];
+// cache:'reload' skips the 10-min HTTP cache; otherwise a new CACHE can store old code.
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES.map(f => new Request(f, {cache: 'reload'})))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('mimi-offline-') && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim()));
